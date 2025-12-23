@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Voz - Renata Vidal ",
+  "description": "Una aplicación de voz conversacional con una personalidad informativa y cercana de 25 años, utilizando Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
